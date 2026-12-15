@@ -1,0 +1,15 @@
+experiment,labels,MAE,MedAE,MAPE_%,MdAPE_%,RMSE
+0 Baseline: median rate/mile by equipment,all,212.267,124.498,10.583,6.837,636.636
+0 Baseline: median rate/mile by equipment,clean,162.695,123.122,8.381,6.719,223.354
+1 Ridge + splines (interpretable),all,145.026,59.856,6.649,2.913,625.653
+1 Ridge + splines (interpretable),clean,94.513,58.461,4.371,2.858,143.437
+"2 LightGBM, squared error, all rows",all,162.517,72.124,7.405,3.641,633.288
+"2 LightGBM, squared error, all rows",clean,112.283,70.505,5.136,3.566,174.465
+"3 LightGBM, Huber, all rows",all,133.52,41.637,6.16,1.896,625.387
+"3 LightGBM, Huber, all rows",clean,82.935,40.287,3.878,1.854,137.889
+"4 LightGBM, L1, all rows",all,133.352,38.47,6.195,1.699,627.025
+"4 LightGBM, L1, all rows",clean,82.75,37.131,3.913,1.657,139.36
+"5 LightGBM, squared error, extreme labels removed from training",all,133.101,39.019,6.142,1.762,626.183
+"5 LightGBM, squared error, extreme labels removed from training",clean,82.517,37.804,3.861,1.722,139.524
+6 Blend of models 4 and 5,all,132.634,38.69,6.139,1.735,626.411
+6 Blend of models 4 and 5,clean,82.033,37.557,3.857,1.691,138.156
